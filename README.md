@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Akash7890-bit/LEETCODE/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Akash7890-bit/LEETCODE/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Akash7890-bit/LEETCODE/tree/master/0047-permutations-ii) |
+| [0066-plus-one](https://github.com/Akash7890-bit/LEETCODE/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Akash7890-bit/LEETCODE/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Akash7890-bit/LEETCODE/tree/master/0090-subsets-ii) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Akash7890-bit/LEETCODE/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Akash7890-bit/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/Akash7890-bit/LEETCODE/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/Akash7890-bit/LEETCODE/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Akash7890-bit/LEETCODE/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Akash7890-bit/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0342-power-of-four](https://github.com/Akash7890-bit/LEETCODE/tree/master/0342-power-of-four) |
